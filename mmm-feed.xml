@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>“The Sun himself is weak when he first...” - Charles Dickens</title>
+    <title>“The best of all gifts around any Christmas...” - Burton Hillis</title>
     <link>https://www.texinspec.com/monday-motivator</link>
     <description>Weekly motivation from TexInspec</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:16:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:34:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/jonathanscrow/mmm-rss-feed/refs/heads/main/mmm-feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>“The Sun himself is weak when he first...” - Charles Dickens</title>
-      <link>https://www.texinspec.com/monday-motivator/wk032</link>
-      <guid isPermaLink="false">mmm-wk032-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+      <title>“The best of all gifts around any Christmas...” - Burton Hillis</title>
+      <link>https://www.texinspec.com/monday-motivator/wk033</link>
+      <guid isPermaLink="false">mmm-wk033-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0600</pubDate>
       <author>clientcare@texinspec.com (TexInspec)</author>
-      <description><![CDATA[<img src="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e476fece50437c2bd2.png" alt="Monday Motivator Week 32" style="max-width:600px;width:100%;height:auto;display:block;margin:0 auto;" />]]></description>
+      <description><![CDATA[<img src="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e42c10cdf20f4fbbe8.png" alt="Monday Motivator Week 33" style="max-width:600px;width:100%;height:auto;display:block;margin:0 auto;" />]]></description>
       <content:encoded><![CDATA[
 <div style="text-align:center;font-family:Georgia,serif;">
   <blockquote style="font-size:20px;font-style:italic;margin:24px auto;max-width:540px;line-height:1.5;">
-    &ldquo;The Sun himself is weak when he first rises, and gathers strength and courage as the day gets on.&rdquo;
+    &ldquo;The best of all gifts around any Christmas tree: the presence of a happy family all wrapped up in each other.&rdquo;
   </blockquote>
-  <p style="font-size:16px;color:#555;margin-top:16px;">&mdash; Charles Dickens</p>
+  <p style="font-size:16px;color:#555;margin-top:16px;">&mdash; Burton Hillis</p>
 </div>
 ]]></content:encoded>
-      <enclosure url="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e476fece50437c2bd2.png" type="image/png" length="0" />
-      <media:content url="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e476fece50437c2bd2.png" medium="image" type="image/png" />
+      <enclosure url="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e42c10cdf20f4fbbe8.png" type="image/png" length="0" />
+      <media:content url="https://assets.cdn.filesafe.space/Q9BBw0k6pwAG1UWv1dSU/media/69fa42e42c10cdf20f4fbbe8.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
